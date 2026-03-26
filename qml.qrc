@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/GalleryScreen.qml</file>
+        <file>qml/components/SplashCard.qml</file>
+        <file>qml/splashes/SplashBase.qml</file>
+        <file>qml/splashes/Splash1_Spectrum.qml</file>
+        <file>qml/splashes/Splash2_Constellation.qml</file>
+        <file>qml/splashes/Splash3_Radar.qml</file>
+        <file>qml/splashes/Splash4_Oscilloscope.qml</file>
+        <file>qml/splashes/Splash5_CircuitTrace.qml</file>
+        <file>qml/splashes/Splash6_RFPropagation.qml</file>
+        <file>qml/splashes/Splash7_Satellite.qml</file>
+        <file>qml/splashes/Splash8_Waveform.qml</file>
+        <file>qml/splashes/Splash9_Waterfall.qml</file>
+        <file>qml/splashes/Splash10_Network.qml</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="qml/splashes/SplashBase.qml">../qml/splashes/SplashBase.qml</file>
+        <file alias="qml/splashes/Splash1_Spectrum.qml">../qml/splashes/Splash1_Spectrum.qml</file>
+        <file alias="qml/splashes/Splash2_Constellation.qml">../qml/splashes/Splash2_Constellation.qml</file>
+        <file alias="qml/splashes/Splash3_Radar.qml">../qml/splashes/Splash3_Radar.qml</file>
+        <file alias="qml/splashes/Splash4_Oscilloscope.qml">../qml/splashes/Splash4_Oscilloscope.qml</file>
+        <file alias="qml/splashes/Splash5_CircuitTrace.qml">../qml/splashes/Splash5_CircuitTrace.qml</file>
+        <file alias="qml/splashes/Splash6_RFPropagation.qml">../qml/splashes/Splash6_RFPropagation.qml</file>
+        <file alias="qml/splashes/Splash7_Satellite.qml">../qml/splashes/Splash7_Satellite.qml</file>
+        <file alias="qml/splashes/Splash8_Waveform.qml">../qml/splashes/Splash8_Waveform.qml</file>
+        <file alias="qml/splashes/Splash9_Waterfall.qml">../qml/splashes/Splash9_Waterfall.qml</file>
+        <file alias="qml/splashes/Splash10_Network.qml">../qml/splashes/Splash10_Network.qml</file>
+        <file alias="qml/SplashLoader.qml">SplashLoader.qml</file>
+    </qresource>
+</RCC>

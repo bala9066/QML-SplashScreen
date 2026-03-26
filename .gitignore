@@ -1,0 +1,23 @@
+# Build output
+release/
+debug/
+build/
+*.o
+*.obj
+*.exe
+*.dll
+
+# Qt generated
+moc_*
+ui_*
+qrc_*
+Makefile*
+.qmake.stash
+*.pro.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
