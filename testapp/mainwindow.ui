@@ -170,11 +170,48 @@
             </widget>
            </item>
            <item row="2" column="0">
+            <widget class="QLabel" name="lblSaStart">
+             <property name="text"><string>Start Freq (MHz):</string></property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QDoubleSpinBox" name="spinSaStart">
+             <property name="maximum"><double>6000.000000</double></property>
+             <property name="value"><double>950.000000</double></property>
+             <property name="suffix"><string> MHz</string></property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="lblSaStop">
+             <property name="text"><string>Stop Freq (MHz):</string></property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QDoubleSpinBox" name="spinSaStop">
+             <property name="maximum"><double>6000.000000</double></property>
+             <property name="value"><double>1050.000000</double></property>
+             <property name="suffix"><string> MHz</string></property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="lblSaRefLevel">
+             <property name="text"><string>Ref Level (dBm):</string></property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QDoubleSpinBox" name="spinSaRefLevel">
+             <property name="minimum"><double>-100.0</double></property>
+             <property name="maximum"><double>50.0</double></property>
+             <property name="value"><double>20.0</double></property>
+             <property name="suffix"><string> dBm</string></property>
+            </widget>
+           </item>
+           <item row="5" column="0">
             <widget class="QLabel" name="lblSaRbw">
              <property name="text"><string>RBW:</string></property>
             </widget>
            </item>
-           <item row="2" column="1">
+           <item row="5" column="1">
             <widget class="QComboBox" name="comboSaRbw">
              <item><property name="text"><string>Auto</string></property></item>
              <item><property name="text"><string>1 kHz</string></property></item>
@@ -183,17 +220,56 @@
              <item><property name="text"><string>1 MHz</string></property></item>
             </widget>
            </item>
-           <item row="3" column="0">
+           <item row="6" column="0">
+            <widget class="QLabel" name="lblSaVbw">
+             <property name="text"><string>VBW:</string></property>
+            </widget>
+           </item>
+           <item row="6" column="1">
+            <widget class="QComboBox" name="comboSaVbw">
+             <item><property name="text"><string>Auto</string></property></item>
+             <item><property name="text"><string>1 kHz</string></property></item>
+             <item><property name="text"><string>10 kHz</string></property></item>
+             <item><property name="text"><string>100 kHz</string></property></item>
+            </widget>
+           </item>
+           <item row="7" column="0">
+            <widget class="QLabel" name="lblSaTrace">
+             <property name="text"><string>Trace:</string></property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QComboBox" name="comboSaTrace">
+             <item><property name="text"><string>Clear/Write</string></property></item>
+             <item><property name="text"><string>Max Hold</string></property></item>
+             <item><property name="text"><string>Average</string></property></item>
+             <item><property name="text"><string>Min Hold</string></property></item>
+            </widget>
+           </item>
+           <item row="8" column="0">
+            <widget class="QLabel" name="lblSaDetector">
+             <property name="text"><string>Detector:</string></property>
+            </widget>
+           </item>
+           <item row="8" column="1">
+            <widget class="QComboBox" name="comboSaDetector">
+             <item><property name="text"><string>Auto Peak</string></property></item>
+             <item><property name="text"><string>Pos Peak</string></property></item>
+             <item><property name="text"><string>RMS</string></property></item>
+             <item><property name="text"><string>Sample</string></property></item>
+            </widget>
+           </item>
+           <item row="9" column="0">
             <spacer name="saSpacer">
              <property name="orientation"><enum>Qt::Vertical</enum></property>
             </spacer>
            </item>
-           <item row="4" column="0" colspan="2">
+           <item row="10" column="0" colspan="2">
             <widget class="QPushButton" name="btnSaSweep">
              <property name="text"><string>Start Sweep</string></property>
             </widget>
            </item>
-           <item row="5" column="0" colspan="2">
+           <item row="11" column="0" colspan="2">
             <widget class="QPushButton" name="btnSaPeakSearch">
              <property name="text"><string>Peak Search</string></property>
              <property name="styleSheet"><string>QPushButton { background-color: #1f6feb; } QPushButton:hover { background-color: #388bfd; }</string></property>
@@ -203,20 +279,40 @@
          </widget>
         </item>
         <item>
-         <widget class="QGroupBox" name="saLogGroup">
-          <property name="title">
-           <string>Activity Log</string>
-          </property>
-          <layout class="QVBoxLayout" name="saLogLayout">
-           <item>
-            <widget class="QTextEdit" name="saLogText">
-             <property name="readOnly"><bool>true</bool></property>
-             <property name="plainText"><string>> SA Module Ready
+         <layout class="QVBoxLayout" name="saRightLayout">
+          <item>
+           <widget class="QCustomPlot" name="plotSA" native="true">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+              <horstretch>1</horstretch>
+              <verstretch>1</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QGroupBox" name="saLogGroup">
+            <property name="maximumSize">
+             <size>
+              <width>16777215</width>
+              <height>100</height>
+             </size>
+            </property>
+            <property name="title">
+             <string>Activity Log</string>
+            </property>
+            <layout class="QVBoxLayout" name="saLogLayout">
+             <item>
+              <widget class="QTextEdit" name="saLogText">
+               <property name="readOnly"><bool>true</bool></property>
+               <property name="plainText"><string>> SA Module Ready
 > Awaiting sweep configuration...</string></property>
-            </widget>
-           </item>
-          </layout>
-         </widget>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
         </item>
        </layout>
       </widget>
@@ -258,11 +354,58 @@
             </widget>
            </item>
            <item row="2" column="0">
+            <widget class="QLabel" name="lblVnaCenter">
+             <property name="text"><string>Center Freq (MHz):</string></property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QDoubleSpinBox" name="spinVnaCenter">
+             <property name="maximum"><double>6000.000000</double></property>
+             <property name="value"><double>1050.000000</double></property>
+             <property name="suffix"><string> MHz</string></property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="lblVnaSpan">
+             <property name="text"><string>Span (MHz):</string></property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QDoubleSpinBox" name="spinVnaSpan">
+             <property name="maximum"><double>6000.000000</double></property>
+             <property name="value"><double>1900.000000</double></property>
+             <property name="suffix"><string> MHz</string></property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="lblVnaPoints">
+             <property name="text"><string>Points:</string></property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QSpinBox" name="spinVnaPoints">
+             <property name="maximum"><number>100001</number></property>
+             <property name="value"><number>301</number></property>
+            </widget>
+           </item>
+           <item row="5" column="0">
+            <widget class="QLabel" name="lblVnaIfbw">
+             <property name="text"><string>IF BW (kHz):</string></property>
+            </widget>
+           </item>
+           <item row="5" column="1">
+            <widget class="QComboBox" name="comboVnaIfbw">
+             <item><property name="text"><string>10</string></property></item>
+             <item><property name="text"><string>30</string></property></item>
+             <item><property name="text"><string>100</string></property></item>
+            </widget>
+           </item>
+           <item row="6" column="0">
             <widget class="QLabel" name="lblVnaParam">
              <property name="text"><string>S-Parameter:</string></property>
             </widget>
            </item>
-           <item row="2" column="1">
+           <item row="6" column="1">
             <widget class="QComboBox" name="comboVnaParam">
              <item><property name="text"><string>S11</string></property></item>
              <item><property name="text"><string>S21</string></property></item>
@@ -270,17 +413,53 @@
              <item><property name="text"><string>S22</string></property></item>
             </widget>
            </item>
-           <item row="3" column="0">
+           <item row="7" column="0">
+            <widget class="QLabel" name="lblVnaFormat">
+             <property name="text"><string>Format:</string></property>
+            </widget>
+           </item>
+           <item row="7" column="1">
+            <widget class="QComboBox" name="comboVnaFormat">
+             <item><property name="text"><string>Log Mag</string></property></item>
+             <item><property name="text"><string>Phase</string></property></item>
+             <item><property name="text"><string>Smith Chart</string></property></item>
+            </widget>
+           </item>
+           <item row="8" column="0">
+            <widget class="QLabel" name="lblVnaAvg">
+             <property name="text"><string>Averaging:</string></property>
+            </widget>
+           </item>
+           <item row="8" column="1">
+            <widget class="QSpinBox" name="spinVnaAvg">
+             <property name="minimum"><number>1</number></property>
+             <property name="maximum"><number>100</number></property>
+             <property name="value"><number>1</number></property>
+            </widget>
+           </item>
+           <item row="9" column="0">
+            <widget class="QLabel" name="lblVnaSmooth">
+             <property name="text"><string>Smoothing:</string></property>
+            </widget>
+           </item>
+           <item row="9" column="1">
+            <widget class="QComboBox" name="comboVnaSmooth">
+             <item><property name="text"><string>Off</string></property></item>
+             <item><property name="text"><string>1%</string></property></item>
+             <item><property name="text"><string>5%</string></property></item>
+            </widget>
+           </item>
+           <item row="10" column="0">
             <spacer name="vnaSpacer">
              <property name="orientation"><enum>Qt::Vertical</enum></property>
             </spacer>
            </item>
-           <item row="4" column="0" colspan="2">
+           <item row="11" column="0" colspan="2">
             <widget class="QPushButton" name="btnVnaSweep">
              <property name="text"><string>Start Measurement</string></property>
             </widget>
            </item>
-           <item row="5" column="0" colspan="2">
+           <item row="12" column="0" colspan="2">
             <widget class="QPushButton" name="btnVnaCalibrate">
              <property name="text"><string>Calibrate</string></property>
              <property name="styleSheet"><string>QPushButton { background-color: #8957e5; } QPushButton:hover { background-color: #a371f7; }</string></property>
@@ -290,20 +469,40 @@
          </widget>
         </item>
         <item>
-         <widget class="QGroupBox" name="vnaLogGroup">
-          <property name="title">
-           <string>Activity Log</string>
-          </property>
-          <layout class="QVBoxLayout" name="vnaLogLayout">
-           <item>
-            <widget class="QTextEdit" name="vnaLogText">
-             <property name="readOnly"><bool>true</bool></property>
-             <property name="plainText"><string>> VNA Module Ready
+         <layout class="QVBoxLayout" name="vnaRightLayout">
+          <item>
+           <widget class="QCustomPlot" name="plotVNA" native="true">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+              <horstretch>1</horstretch>
+              <verstretch>1</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QGroupBox" name="vnaLogGroup">
+            <property name="maximumSize">
+             <size>
+              <width>16777215</width>
+              <height>100</height>
+             </size>
+            </property>
+            <property name="title">
+             <string>Activity Log</string>
+            </property>
+            <layout class="QVBoxLayout" name="vnaLogLayout">
+             <item>
+              <widget class="QTextEdit" name="vnaLogText">
+               <property name="readOnly"><bool>true</bool></property>
+               <property name="plainText"><string>> VNA Module Ready
 > Awaiting calibration...</string></property>
-            </widget>
-           </item>
-          </layout>
-         </widget>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
         </item>
        </layout>
       </widget>
@@ -356,6 +555,14 @@
    <property name="text"><string>About</string></property>
   </action>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QCustomPlot</class>
+   <extends>QWidget</extends>
+   <header>qcustomplot/qcustomplot.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
  <resources/>
  <connections/>
 </ui>
