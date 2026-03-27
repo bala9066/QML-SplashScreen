@@ -3,6 +3,7 @@
         <file>qml/main.qml</file>
         <file>qml/GalleryScreen.qml</file>
         <file>qml/components/SplashCard.qml</file>
+        <file>qml/components/BackButton.qml</file>
         <file>qml/splashes/SplashBase.qml</file>
         <file>qml/splashes/Splash1_Spectrum.qml</file>
         <file>qml/splashes/Splash2_Constellation.qml</file>
@@ -14,5 +15,25 @@
         <file>qml/splashes/Splash8_Waveform.qml</file>
         <file>qml/splashes/Splash9_Waterfall.qml</file>
         <file>qml/splashes/Splash10_Network.qml</file>
+        <file>qml/splashes/Splash11_RadarSweep.qml</file>
+        <file>qml/splashes/Splash12_SonarPing.qml</file>
+        <file>qml/splashes/Splash13_AvionicsHUD.qml</file>
+        <file>qml/splashes/Splash14_TargetLock.qml</file>
+        <file>qml/splashes/Splash15_SatelliteOrbit.qml</file>
+        <file>qml/splashes/Splash16_LaunchTelemetry.qml</file>
+        <file>qml/splashes/Splash17_DronePayload.qml</file>
+        <file>qml/splashes/Splash18_BallisticsArc.qml</file>
+        <file>qml/splashes/Splash19_QuantumEncryption.qml</file>
+        <file>qml/splashes/Splash20_ElectronicJamming.qml</file>
+        <file>qml/splashes/Splash21_NetworkC4ISR.qml</file>
+        <file>qml/splashes/Splash22_CyberBreach.qml</file>
+        <file>qml/splashes/Splash23_LidarPointCloud.qml</file>
+        <file>qml/splashes/Splash24_ThermalImaging.qml</file>
+        <file>qml/splashes/Splash25_PhasedArray.qml</file>
+        <file>qml/splashes/Splash26_SubmarineNav.qml</file>
+        <file>qml/splashes/Splash27_HexGridMap.qml</file>
+        <file>qml/splashes/Splash28_AWACSPlot.qml</file>
+        <file>qml/splashes/Splash29_DefenseShield.qml</file>
+        <file>qml/splashes/Splash30_SystemBoot.qml</file>
     </qresource>
 </RCC>

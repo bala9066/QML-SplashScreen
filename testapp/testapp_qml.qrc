@@ -11,6 +11,26 @@
         <file alias="qml/splashes/Splash8_Waveform.qml">../qml/splashes/Splash8_Waveform.qml</file>
         <file alias="qml/splashes/Splash9_Waterfall.qml">../qml/splashes/Splash9_Waterfall.qml</file>
         <file alias="qml/splashes/Splash10_Network.qml">../qml/splashes/Splash10_Network.qml</file>
+        <file alias="qml/splashes/Splash11_RadarSweep.qml">../qml/splashes/Splash11_RadarSweep.qml</file>
+        <file alias="qml/splashes/Splash12_SonarPing.qml">../qml/splashes/Splash12_SonarPing.qml</file>
+        <file alias="qml/splashes/Splash13_AvionicsHUD.qml">../qml/splashes/Splash13_AvionicsHUD.qml</file>
+        <file alias="qml/splashes/Splash14_TargetLock.qml">../qml/splashes/Splash14_TargetLock.qml</file>
+        <file alias="qml/splashes/Splash15_SatelliteOrbit.qml">../qml/splashes/Splash15_SatelliteOrbit.qml</file>
+        <file alias="qml/splashes/Splash16_LaunchTelemetry.qml">../qml/splashes/Splash16_LaunchTelemetry.qml</file>
+        <file alias="qml/splashes/Splash17_DronePayload.qml">../qml/splashes/Splash17_DronePayload.qml</file>
+        <file alias="qml/splashes/Splash18_BallisticsArc.qml">../qml/splashes/Splash18_BallisticsArc.qml</file>
+        <file alias="qml/splashes/Splash19_QuantumEncryption.qml">../qml/splashes/Splash19_QuantumEncryption.qml</file>
+        <file alias="qml/splashes/Splash20_ElectronicJamming.qml">../qml/splashes/Splash20_ElectronicJamming.qml</file>
+        <file alias="qml/splashes/Splash21_NetworkC4ISR.qml">../qml/splashes/Splash21_NetworkC4ISR.qml</file>
+        <file alias="qml/splashes/Splash22_CyberBreach.qml">../qml/splashes/Splash22_CyberBreach.qml</file>
+        <file alias="qml/splashes/Splash23_LidarPointCloud.qml">../qml/splashes/Splash23_LidarPointCloud.qml</file>
+        <file alias="qml/splashes/Splash24_ThermalImaging.qml">../qml/splashes/Splash24_ThermalImaging.qml</file>
+        <file alias="qml/splashes/Splash25_PhasedArray.qml">../qml/splashes/Splash25_PhasedArray.qml</file>
+        <file alias="qml/splashes/Splash26_SubmarineNav.qml">../qml/splashes/Splash26_SubmarineNav.qml</file>
+        <file alias="qml/splashes/Splash27_HexGridMap.qml">../qml/splashes/Splash27_HexGridMap.qml</file>
+        <file alias="qml/splashes/Splash28_AWACSPlot.qml">../qml/splashes/Splash28_AWACSPlot.qml</file>
+        <file alias="qml/splashes/Splash29_DefenseShield.qml">../qml/splashes/Splash29_DefenseShield.qml</file>
+        <file alias="qml/splashes/Splash30_SystemBoot.qml">../qml/splashes/Splash30_SystemBoot.qml</file>
         <file alias="qml/SplashLoader.qml">SplashLoader.qml</file>
     </qresource>
 </RCC>
